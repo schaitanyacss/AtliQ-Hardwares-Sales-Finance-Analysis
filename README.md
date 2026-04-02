@@ -26,9 +26,23 @@ Evaluates if regional targets were met.
     
   -  Top Performer: New Zealand exceeded its target by 11.0%.
 
-#### 3. P&L Statement (Fiscal Year & Month)
-Tracks profitability trends over time.
+#### 3. P&L Statement by Fiscal Year
+Tracks profitability trends over years.
 
   -  FY 2021 Performance: Net Sales grew by 204.48% to $598.88M.
 
-  -  Margin Analysis: While sales increased, the Gross Margin % dipped slightly from 37.28% in 2020 to 36.43% in 2021.
+  -  Profitability Benchmark: The company maintained a healthy Gross Margin of $218.16M for 2021, despite a slight 2.27% dip in margin percentage compared to 2020.
+
+#### 4. P&L Statement by Market
+Tracks market performance.
+
+   -   Market Leader: India is the most critical market for revenue, generating $161.26M in Net Sales during 2021.
+
+   -   Highest Profitability: New Zealand recorded the highest Gross Margin percentage at 48.23%, significantly outperforming the global average.
+
+#### 5. P&L Statement by Month
+Tracks profitability trends over months.
+
+   -   Peak Sales Period: December is the strongest month for the business, hitting a high of $78.06M in Net Sales for 2021.
+
+   -   YoY Recovery: March 2021 showed an exceptional recovery with a 1981.59% sales increase compared to the previous year.
