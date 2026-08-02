@@ -1,48 +1,72 @@
-# AtliQ-Hardwares-Sales-Finance-Analysis
-### Project Overview
-This project focuses on optimizing sales and financial reporting for AtliQ Hardwares, a global consumer electronics company. Using Power Query, Power Pivot, and DAX, I developed five comprehensive reports to monitor customer performance, market targets, and profitability across three fiscal years (2019–2021).
+<img width="1708" height="934" alt="ERD" src="https://github.com/user-attachments/assets/207fbd77-b0c6-454a-a78a-be8503d0d1ad" /># AtliQ Hardwares: Global Sales & Finance Performance Analysis
 
-### Technical Skills Demonstrated
+## Project Background & Overview
+AtliQ Hardwares is a global consumer electronics company providing high-quality hardware products worldwide. To maintain its competitive edge in a rapidly evolving market, the company requires a sophisticated analytical framework to monitor performance across various dimensions including customers, markets, and fiscal cycles.
+
+This project thoroughly analyzes and synthesizes over **1 million rows of data** to uncover critical insights that improve commercial success. By moving beyond simple data processing, this analysis provides stakeholders with a clear view of profitability, regional target attainment, and customer growth trends from 2019 to 2021.
+
+**Key Objectives:**
+*   **Sales Trend Analysis:** Evaluate historical performance to identify peak periods and growth patterns.
+*   **Market Comparisons:** Benchmark regional performance against set targets to identify underperforming sectors.
+*   **Customer Performance:** Identify high-growth and high-value customer segments.
+*   **Profitability Assessment:** Track P&L metrics (Net Sales, Gross Margin) across fiscal years.
+
+---
+
+## Data Structure Overview
+The analysis is built upon a **Star-Schema** architecture, ensuring efficient data relationships between Fact and Dimension tables. The dataset contains information widely applicable across industries, including dates, customer demographics (region, country, currency), and product categories.
+
+
+
+---
+
+## Executive Summary
+Despite a massive **204.48% Year-over-Year (YoY) growth** in 2021, reaching **$598.88M in Net Sales**, AtliQ Hardwares **missed its global target by $54.94M (-8.4%)**. While **India** remains the dominant revenue driver ($161.26M), **New Zealand** emerged as the most efficient market with a record **48.23% Gross Margin**. Sales exhibit strong seasonality, consistently peaking in **December**.
+
+---
+
+## Analysis Reports
+*   [Customer Performance Report](https://github.com/schaitanyacss/AtliQ-Hardwares-Sales-Finance-Analysis/blob/main/Customer_Performance_Report.pdf)
+*   [Market Performance vs Target](https://github.com/schaitanyacss/AtliQ-Hardwares-Sales-Finance-Analysis/blob/main/Markert_Performance%20vs%20Target.pdf)
+*   [P&L Statement by Fiscal Year](https://github.com/schaitanyacss/AtliQ-Hardwares-Sales-Finance-Analysis/blob/main/P%26L%20Statement_Fiscal%20Year.pdf)
+*   [P&L Statement by Market](https://github.com/schaitanyacss/AtliQ-Hardwares-Sales-Finance-Analysis/blob/main/P%26L%20Statement_Market.pdf)
+*   [P&L Statement by Month](https://github.com/schaitanyacss/AtliQ-Hardwares-Sales-Finance-Analysis/blob/main/P%26L%20Statement_Month.pdf)
+
+---
+
+## Insights Deep Dive
+
+### 1. Market & Target Performance
+*   **Regional Variance:** While the overall market missed targets, **Japan, Portugal, India** stood out as a top 3 and **Poland, Canada, Spain** stood out to be bottom 3 performers in terms of meeting their sales targets.
+*   **Primary Revenue Driver:** **India** continues to be the most critical market, generating nearly 27% of total 2021 Net Sales ($161.26M).
+
+### 2. Customer Growth & Profitability
+*   **Top Customer:** **Amazon** secured its position as the top customer in 2021 with **$82.09M** in sales.
+*   **Explosive Growth:** **Nova** demonstrated the highest scalability, with a staggering **2564.9% growth** between 2020 and 2021.
+*   **Margin Health:** The company maintained a healthy Gross Margin of **$218.16M** in 2021, despite a minor 2.27% dip in margin percentage compared to the previous year.
+
+### 3. Seasonality Trends
+*   **Peak Period:** **December** remains the strongest month for the business, hitting a high of **$78.06M** in Net Sales for 2021.
+*   **Recovery Metrics:** March 2021 showed a massive **1981.59% recovery** compared to the same month in the prior year, indicating a strong rebound from previous lows.
+
+---
+
+## Recommendations
+*   **Target Calibration:** Investigate the specific factors leading to the **$54.94M target miss** in underperforming markets and apply the "New Zealand Model" (high-margin focus) to these regions.
+*   **Inventory Optimization:** Align supply chain and marketing efforts with the **December peak** to ensure zero stock-outs during the highest-revenue month.
+*   **Customer Retention:** Develop exclusive partnership programs for high-growth customers like **Nova** to sustain their current momentum and scale.
+
+---
+
+## Caveats & Assumptions
+*   **Data Scope:** The analysis is based on historical data from 2019 to 2021; current market conditions may vary.
+*   **Data Integrity:** Assumes accuracy in the provided 1M+ rows of source data regarding currency conversions and regional data points.
+
+---
+
+## Technical Appendix
+Technical skills demonstrated: Power Query (ETL), Power Pivot (Data Modeling), DAX (Measures).
 * Data Extraction & ETL: Cleaned and transformed 1M+ rows of data using Power Query.
-
 * Data Modeling: Established a Star-Schema with Fact and Dimension tables in Power Pivot.
-
-* DAX (Data Analysis Expressions): Created 20+ calculated measures for Net Sales, COGS, Gross Margin %, and Year-over-Year (YoY) growth.
-
-* Financial Analysis: Built dynamic P&L statements with monthly and market-level drill-downs.
-
-### Key Reports & Insights
-#### 1. [Customer Performance Report](https://github.com/schaitanyacss/AtliQ-Hardwares-Sales-Finance-Analysis/blob/main/Customer_Performance_Report.pdf)
-Analyzes Net Sales performance across global customers.
-
-   -  Highlight: Amazon emerged as the top customer in 2021 with $82.09M in sales.
-
-   -  Growth: Nova showed a staggering growth of 2564.9% between 2020 and 2021.
-
-#### 2. [Market Performance vs Target](https://github.com/schaitanyacss/AtliQ-Hardwares-Sales-Finance-Analysis/blob/main/Markert_Performance%20vs%20Target.pdf)
-Evaluates if regional targets were met.
-
-  -  Insight: The overall market missed the 2021 target by $54.94M (-8.4%).
-    
-  -  Top Performer: New Zealand exceeded its target by 11.0%.
-
-#### 3. [P&L Statement by Fiscal Year](https://github.com/schaitanyacss/AtliQ-Hardwares-Sales-Finance-Analysis/blob/main/P%26L%20Statement_Fiscal%20Year.pdf)
-Tracks profitability trends over years.
-
-  -  FY 2021 Performance: Net Sales grew by 204.48% to $598.88M.
-
-  -  Profitability Benchmark: The company maintained a healthy Gross Margin of $218.16M for 2021, despite a slight 2.27% dip in margin percentage compared to 2020.
-
-#### 4. [P&L Statement by Market](https://github.com/schaitanyacss/AtliQ-Hardwares-Sales-Finance-Analysis/blob/main/P%26L%20Statement_Market.pdf)
-Tracks market performance.
-
-   -   Market Leader: India is the most critical market for revenue, generating $161.26M in Net Sales during 2021.
-
-   -   Highest Profitability: New Zealand recorded the highest Gross Margin percentage at 48.23%, significantly outperforming the global average.
-
-#### 5. [P&L Statement by Month](https://github.com/schaitanyacss/AtliQ-Hardwares-Sales-Finance-Analysis/blob/main/P%26L%20Statement_Month.pdf)
-Tracks profitability trends over months.
-
-   -   Peak Sales Period: December is the strongest month for the business, hitting a high of $78.06M in Net Sales for 2021.
-
-   -   YoY Recovery: March 2021 showed an exceptional recovery with a 1981.59% sales increase compared to the previous year.
+* DAX (Data Analysis Expressions): Created 10+ calculated measures for Net Sales, COGS, Gross Margin %, and Year-over-Year (YoY) growth, etc.
+  
