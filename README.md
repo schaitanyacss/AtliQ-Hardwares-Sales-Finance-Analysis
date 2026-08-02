@@ -1,4 +1,4 @@
-<img width="1708" height="934" alt="ERD" src="https://github.com/user-attachments/assets/207fbd77-b0c6-454a-a78a-be8503d0d1ad" /># AtliQ Hardwares: Global Sales & Finance Performance Analysis
+# AtliQ Hardwares: Global Sales & Finance Performance Analysis
 
 ## Project Background & Overview
 AtliQ Hardwares is a global consumer electronics company providing high-quality hardware products worldwide. To maintain its competitive edge in a rapidly evolving market, the company requires a sophisticated analytical framework to monitor performance across various dimensions including customers, markets, and fiscal cycles.
@@ -16,7 +16,7 @@ This project thoroughly analyzes and synthesizes over **1 million rows of data**
 ## Data Structure Overview
 The analysis is built upon a **Star-Schema** architecture, ensuring efficient data relationships between Fact and Dimension tables. The dataset contains information widely applicable across industries, including dates, customer demographics (region, country, currency), and product categories.
 
-
+<img width="1708" height="934" alt="ERD" src="https://github.com/user-attachments/assets/207fbd77-b0c6-454a-a78a-be8503d0d1ad" />
 
 ---
 
@@ -34,7 +34,7 @@ Despite a massive **204.48% Year-over-Year (YoY) growth** in 2021, reaching **$5
 
 ---
 
-## Insights Deep Dive
+## Key Insights
 
 ### 1. Market & Target Performance
 *   **Regional Variance:** While the overall market missed targets, **Japan, Portugal, India** stood out as a top 3 and **Poland, Canada, Spain** stood out to be bottom 3 performers in terms of meeting their sales targets.
