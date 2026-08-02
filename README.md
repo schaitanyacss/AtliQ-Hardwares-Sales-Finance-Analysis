@@ -1,4 +1,4 @@
-# AtliQ Hardwares: Global Sales & Finance Performance Analysis
+# Global Sales & Finance Performance Analysis
 
 ## Project Background & Overview
 AtliQ Hardwares is a global consumer electronics company providing high-quality hardware products worldwide. To maintain its competitive edge in a rapidly evolving market, the company requires a sophisticated analytical framework to monitor performance across various dimensions including customers, markets, and fiscal cycles.
