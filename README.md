@@ -26,11 +26,11 @@ Despite a massive **204.48% Year-over-Year (YoY) growth** in 2021, reaching **$5
 ---
 
 ## Analysis Reports
-*   [Customer Performance Report](https://github.com/schaitanyacss/AtliQ-Hardwares-Sales-Finance-Analysis/blob/main/Customer_Performance_Report.pdf)
-*   [Market Performance vs Target](https://github.com/schaitanyacss/AtliQ-Hardwares-Sales-Finance-Analysis/blob/main/Markert_Performance%20vs%20Target.pdf)
-*   [P&L Statement by Fiscal Year](https://github.com/schaitanyacss/AtliQ-Hardwares-Sales-Finance-Analysis/blob/main/P%26L%20Statement_Fiscal%20Year.pdf)
-*   [P&L Statement by Market](https://github.com/schaitanyacss/AtliQ-Hardwares-Sales-Finance-Analysis/blob/main/P%26L%20Statement_Market.pdf)
-*   [P&L Statement by Month](https://github.com/schaitanyacss/AtliQ-Hardwares-Sales-Finance-Analysis/blob/main/P%26L%20Statement_Month.pdf)
+*   [Customer Performance Report](Reports/Customer_Performance_Report.pdf)
+*   [Market Performance vs Target](Reports/Market_Performance_vs_Target.pdf)
+*   [P&L Statement by Fiscal Year](Reports/P&L_Statement_Fiscal_Year.pdf)
+*   [P&L Statement by Market](Reports/P&L_Statement_by_Market.pdf)
+*   [P&L Statement by Month](Reports/P&L_Statement_by_Month.pdf)
 
 ---
 
